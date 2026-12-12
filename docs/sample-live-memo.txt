@@ -1,0 +1,14 @@
+# Due-diligence memo — Drift Protocol (DRIFT)
+Mode: live CoinGecko API
+Categories: Decentralized Finance (DeFi), Derivatives, Prediction Markets, Perpetuals, Solana Ecosystem, Binance Alpha Spotlight, Governance
+Price: $0.00707998 · Market cap: $5,197,373 · 24h volume: $2,072,669
+Supply: 734,094,013 circulating of 1,000,000,000 (73.4% float — dilution overhang 26.6%)
+
+Solana mint (CoinGecko platforms.solana): DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7
+On-chain check via https://api.mainnet-beta.solana.com: exists=None, decimals=None, supply=None
+  ⚠ RPC check unavailable: The read operation timed out
+
+Sources:
+  https://api.coingecko.com/api/v3/coins/drift-protocol?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false&sparkline=true
+  https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-ecosystem&order=market_cap_desc&per_page=250&page=1&sparkline=true&price_change_percentage=1h%2C24h%2C7d
+Data by CoinGecko API. Not financial advice.

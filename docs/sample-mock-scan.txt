@@ -1,0 +1,65 @@
+🛰  LONGTAIL SENTINEL — Solana long-tail brief (2026-12-11 06:46 UTC, MOCK fixture data)
+Data: CoinGecko API. Not financial advice; paper trades only.
+
+== SIGNALS (7) ==
+▲ DRIFT (Drift Protocol) score 95.8/100 · rank 141 · $0.28 · mcap $118.0M · vol24 $9.4M
+    liquidity 29.5/30 — 24h volume $9,400,000, turnover 0.080
+    momentum 27.1/30 — 1h +0.8%, 24h +5.6%, 7d +18.4%
+    stability 20.0/20 — hourly volatility 0.14% (7d sparkline)
+    drawdown 19.2/20 — max 7d drawdown 1.4%
+▲ KMNO (Kamino) score 88.5/100 · rank 163 · $0.05 · mcap $96.0M · vol24 $6.1M
+    liquidity 26.1/30 — 24h volume $6,100,000, turnover 0.064
+    momentum 23.3/30 — 1h +0.5%, 24h +3.9%, 7d +12.7%
+    stability 20.0/20 — hourly volatility 0.13% (7d sparkline)
+    drawdown 19.1/20 — max 7d drawdown 1.7%
+▲ PRCL (Parcl) score 85.6/100 · rank 268 · $0.11 · mcap $31.0M · vol24 $2.5M
+    liquidity 19.2/30 — 24h volume $2,450,000, turnover 0.079
+    momentum 30.0/30 — 1h +1.6%, 24h +9.8%, 7d +26.3%
+    stability 19.0/20 — hourly volatility 0.31% (7d sparkline)
+    drawdown 17.4/20 — max 7d drawdown 4.7%
+▲ HONEY (Hivemapper) score 79.2/100 · rank 388 · $0.02 · mcap $13.6M · vol24 $1.4M
+    liquidity 15.0/30 — 24h volume $1,350,000, turnover 0.099
+    momentum 25.9/30 — 1h +0.9%, 24h +6.2%, 7d +15.9%
+    stability 20.0/20 — hourly volatility 0.20% (7d sparkline)
+    drawdown 18.3/20 — max 7d drawdown 3.0%
+▲ CLOUD (Sanctum) score 79.1/100 · rank 205 · $0.09 · mcap $52.0M · vol24 $2.8M
+    liquidity 20.2/30 — 24h volume $2,800,000, turnover 0.054
+    momentum 19.8/30 — 1h +0.1%, 24h +1.8%, 7d +7.5%
+    stability 20.0/20 — hourly volatility 0.10% (7d sparkline)
+    drawdown 19.1/20 — max 7d drawdown 1.6%
+▲ ORCA (Orca) score 73.6/100 · rank 231 · $1.86 · mcap $47.0M · vol24 $1.9M
+    liquidity 17.4/30 — 24h volume $1,900,000, turnover 0.040
+    momentum 17.0/30 — 1h -0.2%, 24h +0.9%, 7d +3.1%
+    stability 20.0/20 — hourly volatility 0.08% (7d sparkline)
+    drawdown 19.2/20 — max 7d drawdown 1.5%
+▲ SAROS (Saros) score 70.8/100 · rank 402 · $0.02 · mcap $11.8M · vol24 $640.0K
+    liquidity 10.3/30 — 24h volume $640,000, turnover 0.054
+    momentum 30.0/30 — 1h +2.9%, 24h +21.5%, 7d +58.0%
+    stability 15.0/20 — hourly volatility 0.56% (7d sparkline)
+    drawdown 15.5/20 — max 7d drawdown 8.1%
+
+== WATCH (1) ==
+· TNSR score 54.1/100 · 7d -9.6%
+
+== REJECTED TRAPS (9) ==
+✕ MCAT: market cap $3,100,000 < $5,000,000; +188% in 24h is vertical — exit-liquidity risk; hourly volatility 1.50% — too wild to size a position against
+✕ STEP: 24h volume $210,000 < $250,000 (ghost liquidity)
+✕ GHOST: 24h volume $4,200 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it)
+✕ EXIT: market cap $4,800,000 < $5,000,000; -73% in 7d — falling knife
+
+== TRENDING SOLANA POOLS (CoinGecko onchain) ==
+· DRIFT / SOL — reserve $18.4M, 24h vol $5.2M
+· KMNO / SOL — reserve $9.6M, 24h vol $3.1M
+
+== NEW POOLS — handle with care ==
+· MCAT / SOL — reserve $42.0K (created 2026-12-11T05:12:00Z)
+· HONEY / SOL — reserve $1.2M (created 2026-12-10T22:40:00Z)
+
+== PAPER LEDGER ==
+Paper bankroll: $5,000.00 (open positions 1, unrealised $+0.00, closed 0)
+  OPEN  RIF      entry $0.0359479  now $0.0359479  +0.00%
+
+Sources (CoinGecko API calls this run):
+  mock://coins/markets?category=solana-ecosystem
+  mock://onchain/networks/solana/trending_pools
+  mock://onchain/networks/solana/new_pools

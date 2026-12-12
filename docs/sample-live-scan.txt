@@ -1,0 +1,223 @@
+🛰  LONGTAIL SENTINEL — Solana long-tail brief (2026-12-11 06:45 UTC, live CoinGecko API)
+Data: CoinGecko API. Not financial advice; paper trades only.
+
+== SIGNALS (1) ==
+▲ RIF (Rootstock Infrastructure Framework) score 62.7/100 · rank 454 · $0.04 · mcap $35.9M · vol24 $7.4M
+    liquidity 27.7/30 — 24h volume $7,426,248, turnover 0.207
+    momentum 20.1/30 — 1h -1.1%, 24h -3.5%, 7d +11.5%
+    stability 2.3/20 — hourly volatility 1.36% (7d sparkline)
+    drawdown 12.7/20 — max 7d drawdown 13.3%
+
+== WATCH (34) ==
+· SOON score 57.4/100 · 7d -5.4%
+· BONK score 52.4/100 · 7d -7.8%
+· LBTC score 48.8/100 · 7d -9.8%
+· AVA score 48.5/100 · 7d -0.6%
+· PYTH score 48.0/100 · 7d -9.9%
+· ZBCN score 47.9/100 · 7d -13.3%
+· RAY score 47.3/100 · 7d -8.4%
+· MELANIA score 47.3/100 · 7d -5.3%
+· TBTC score 46.6/100 · 7d -10.1%
+· BBSOL score 46.3/100 · 7d -14.4%
+· ORCA score 45.9/100 · 7d -16.2%
+· CHZ score 45.7/100 · 7d -16.9%
+· GMT score 45.4/100 · 7d -9.6%
+· PENGU score 44.8/100 · 7d -17.7%
+· CARDS score 44.8/100 · 7d -12.2%
+· KMNO score 44.7/100 · 7d -15.4%
+· GALA score 43.6/100 · 7d -13.5%
+· MOODENG score 43.5/100 · 7d -6.0%
+· BAT score 42.5/100 · 7d -19.9%
+· T score 41.2/100 · 7d -9.0%
+· ORDI score 40.1/100 · 7d -16.8%
+· VIRTUAL score 39.2/100 · 7d -21.3%
+· PNUT score 39.0/100 · 7d -16.1%
+· PEAQ score 37.4/100 · 7d -5.9%
+· SUSHI score 37.4/100 · 7d -15.9%
+· BABYDOGE score 37.2/100 · 7d -10.1%
+· IO score 35.8/100 · 7d -16.7%
+· W score 35.4/100 · 7d -19.4%
+· TROLL score 34.5/100 · 7d -7.3%
+· CARV score 30.5/100 · 7d -9.2%
+· MEW score 30.4/100 · 7d -14.4%
+· ME score 30.4/100 · 7d -12.1%
+· FLOCK score 29.6/100 · 7d -3.1%
+· HOLO score 27.8/100 · 7d -11.8%
+
+== REJECTED TRAPS (215) ==
+✕ REUSD: tokenized stock/ETF/commodity — out of scope
+✕ EURCV: tokenized stock/ETF/commodity — out of scope
+✕ AUSD: pegged/stablecoin-like price action — not a long-tail opportunity
+✕ CASH: pegged/stablecoin-like price action — not a long-tail opportunity
+✕ FRXUSD: pegged/stablecoin-like price action — not a long-tail opportunity
+✕ SPYX: tokenized stock/ETF/commodity — out of scope
+✕ XUSD: pegged/stablecoin-like price action — not a long-tail opportunity
+✕ ONYC: turnover 0.012 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ SPYON: tokenized stock/ETF/commodity — out of scope
+✕ SPCXX: tokenized stock/ETF/commodity — out of scope
+✕ JUPUSD: pegged/stablecoin-like price action — not a long-tail opportunity
+✕ GOOGLX: tokenized stock/ETF/commodity — out of scope
+✕ WOO: hourly volatility 2.05% — too wild to size a position against
+✕ GOOGLON: tokenized stock/ETF/commodity — out of scope
+✕ SPCX: tokenized stock/ETF/commodity — out of scope
+✕ PREOPAI: tokenized stock/ETF/commodity — out of scope
+✕ QQQX: tokenized stock/ETF/commodity — out of scope
+✕ FIGHT: hourly volatility 3.65% — too wild to size a position against
+✕ USDP: tokenized stock/ETF/commodity — out of scope
+✕ JELLYJELLY: hourly volatility 2.22% — too wild to size a position against
+✕ XSGD: tokenized stock/ETF/commodity — out of scope
+✕ HYUSD: pegged/stablecoin-like price action — not a long-tail opportunity
+✕ DBR: turnover 0.017 < 0.02 (nobody actually trades it)
+✕ USX: turnover 0.002 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity
+✕ GEOD: turnover 0.006 < 0.02 (nobody actually trades it)
+✕ SPCXON: tokenized stock/ETF/commodity — out of scope
+✕ STRK: hourly volatility 4.06% — too wild to size a position against
+✕ PORTAL: hourly volatility 4.29% — too wild to size a position against
+✕ QQQON: tokenized stock/ETF/commodity — out of scope
+✕ AUTO: 24h volume $175,731 < $250,000 (ghost liquidity); turnover 0.002 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity
+✕ XAUM: turnover 0.008 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ EUROP: 24h volume $238,159 < $250,000 (ghost liquidity); turnover 0.016 < 0.02 (nobody actually trades it)
+✕ TGBP: 24h volume $166,717 < $250,000 (ghost liquidity); turnover 0.006 < 0.02 (nobody actually trades it)
+✕ NVDAX: tokenized stock/ETF/commodity — out of scope
+✕ TLTON: 24h volume $58,550 < $250,000 (ghost liquidity); turnover 0.003 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ SLVON: tokenized stock/ETF/commodity — out of scope
+✕ SGOVON: 24h volume $134,024 < $250,000 (ghost liquidity); turnover 0.005 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ CRCLX: tokenized stock/ETF/commodity — out of scope
+✕ USDU: 24h volume $37,366 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity
+✕ ZYLO: 24h volume $123,382 < $250,000 (ghost liquidity); turnover 0.006 < 0.02 (nobody actually trades it)
+✕ USDPT: 24h volume $48,632 < $250,000 (ghost liquidity); turnover 0.002 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity
+✕ USD.INFRA: 24h volume $38,885 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ NYC: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ NOPAL: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ ACRED: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ OTFY: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity
+✕ DEJAAA: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ OUSG: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ JLJUPUSD: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ USDO: 24h volume $1 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity
+✕ SBC: 24h volume $9 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity
+✕ HINC: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ CADD: 24h volume $32,155 < $250,000 (ghost liquidity); turnover 0.002 < 0.02 (nobody actually trades it)
+✕ ZEREBRO: hourly volatility 2.04% — too wild to size a position against
+✕ QKA: 24h volume $1,790 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ AGGON: 24h volume $128,421 < $250,000 (ghost liquidity); turnover 0.009 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ TSLAX: tokenized stock/ETF/commodity — out of scope
+✕ CHFAU: 24h volume $13,062 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ IEFAON: 24h volume $239,904 < $250,000 (ghost liquidity); turnover 0.015 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ SWOP: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ GRASS: hourly volatility 1.89% — too wild to size a position against
+✕ MET: hourly volatility 1.84% — too wild to size a position against
+✕ ANTX: tokenized stock/ETF/commodity — out of scope
+✕ BRZ: 24h volume $72,295 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it)
+✕ BLESS: hourly volatility 4.15% — too wild to size a position against
+✕ BIRB: hourly volatility 1.52% — too wild to size a position against
+✕ NVDAON: tokenized stock/ETF/commodity — out of scope
+✕ ANTON: tokenized stock/ETF/commodity — out of scope
+✕ DEP: 24h volume $110,622 < $250,000 (ghost liquidity); turnover 0.004 < 0.02 (nobody actually trades it)
+✕ TRUMP: hourly volatility 1.51% — too wild to size a position against
+✕ MPLX: hourly volatility 1.70% — too wild to size a position against
+✕ CRCLON: tokenized stock/ETF/commodity — out of scope
+✕ IVVON: 24h volume $8,664 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ GOHOME: 24h volume $217,267 < $250,000 (ghost liquidity); turnover 0.007 < 0.02 (nobody actually trades it)
+✕ YZY: 24h volume $199,031 < $250,000 (ghost liquidity); turnover 0.002 < 0.02 (nobody actually trades it)
+✕ TSLAON: tokenized stock/ETF/commodity — out of scope
+✕ STAR: hourly volatility 3.37% — too wild to size a position against
+✕ OHM: 24h volume $95,102 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ APE: hourly volatility 2.47% — too wild to size a position against
+✕ USELESS: hourly volatility 2.03% — too wild to size a position against
+✕ STRCX: 24h volume $175,257 < $250,000 (ghost liquidity); turnover 0.002 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ APXUSD: turnover 0.001 < 0.02 (nobody actually trades it)
+✕ WIF: hourly volatility 1.67% — too wild to size a position against
+✕ MAG7XON: 24h volume $28,597 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ WM: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity; tokenized stock/ETF/commodity — out of scope
+✕ VBILL: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity
+✕ BRSRV: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); pegged/stablecoin-like price action — not a long-tail opportunity
+✕ STRCON: 24h volume $179,575 < $250,000 (ghost liquidity); turnover 0.005 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ ARC: hourly volatility 1.59% — too wild to size a position against
+✕ HIMSON: tokenized stock/ETF/commodity — out of scope
+✕ CRED: 24h volume $18,626 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it)
+✕ ARX: hourly volatility 1.96% — too wild to size a position against
+✕ BIO: hourly volatility 1.50% — too wild to size a position against
+✕ SLC: turnover 0.017 < 0.02 (nobody actually trades it)
+✕ ZIG: turnover 0.019 < 0.02 (nobody actually trades it); hourly volatility 1.91% — too wild to size a position against
+✕ SKR: turnover 0.017 < 0.02 (nobody actually trades it)
+✕ BC: 24h volume $127,583 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it); hourly volatility 1.50% — too wild to size a position against
+✕ NOS: turnover 0.010 < 0.02 (nobody actually trades it)
+✕ MUON: tokenized stock/ETF/commodity — out of scope
+✕ APYUSD: 24h volume $125,570 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it)
+✕ AXYC: 24h volume $89,043 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it)
+✕ SPX: turnover 0.014 < 0.02 (nobody actually trades it); hourly volatility 1.58% — too wild to size a position against
+✕ OZA: 24h volume $1,048 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ JTO: hourly volatility 1.56% — too wild to size a position against
+✕ BAN: hourly volatility 2.68% — too wild to size a position against
+✕ INTCX: turnover 0.016 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ HNT: hourly volatility 2.15% — too wild to size a position against
+✕ CX: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ 2Z: turnover 0.018 < 0.02 (nobody actually trades it)
+✕ MSTRON: tokenized stock/ETF/commodity — out of scope
+✕ BLKGRWON: 24h volume $18,901 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ MSTRX: tokenized stock/ETF/commodity — out of scope
+✕ POPCAT: hourly volatility 1.78% — too wild to size a position against
+✕ CHIP: -29% in 7d — falling knife; hourly volatility 1.63% — too wild to size a position against
+✕ PYBOBO: turnover 0.007 < 0.02 (nobody actually trades it)
+✕ STONK: hourly volatility 2.94% — too wild to size a position against
+✕ BORG: 24h volume $236,611 < $250,000 (ghost liquidity); turnover 0.002 < 0.02 (nobody actually trades it); hourly volatility 1.68% — too wild to size a position against
+✕ ZAMA: -26% in 7d — falling knife
+✕ ORE: turnover 0.013 < 0.02 (nobody actually trades it); hourly volatility 1.56% — too wild to size a position against
+✕ LION: 24h volume $11,833 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it)
+✕ ATH: hourly volatility 1.60% — too wild to size a position against
+✕ BOME: hourly volatility 1.64% — too wild to size a position against
+✕ FRAX: 24h volume $138,580 < $250,000 (ghost liquidity); turnover 0.007 < 0.02 (nobody actually trades it)
+✕ WLFI: -39% in 7d — falling knife; hourly volatility 1.75% — too wild to size a position against
+✕ BP: turnover 0.015 < 0.02 (nobody actually trades it); hourly volatility 1.63% — too wild to size a position against
+✕ NPC: turnover 0.013 < 0.02 (nobody actually trades it); hourly volatility 1.51% — too wild to size a position against
+✕ FARTCOIN: -29% in 7d — falling knife; hourly volatility 1.67% — too wild to size a position against
+✕ DOG: turnover 0.006 < 0.02 (nobody actually trades it)
+✕ ALCH: hourly volatility 1.64% — too wild to size a position against
+✕ NEET: hourly volatility 2.19% — too wild to size a position against
+✕ WMTX: 24h volume $125,277 < $250,000 (ghost liquidity); turnover 0.010 < 0.02 (nobody actually trades it); hourly volatility 4.25% — too wild to size a position against
+✕ BRAINON: 24h volume $28,669 < $250,000 (ghost liquidity); turnover 0.002 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ HOME: hourly volatility 1.83% — too wild to size a position against
+✕ REKT: 24h volume $76,794 < $250,000 (ghost liquidity); turnover 0.003 < 0.02 (nobody actually trades it)
+✕ MNGO: 24h volume $74 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ SANC: hourly volatility 1.92% — too wild to size a position against
+✕ UNT: 24h volume $290 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ PRIZE: 24h volume $106,025 < $250,000 (ghost liquidity); turnover 0.003 < 0.02 (nobody actually trades it)
+✕ TREE: 24h volume $8,116 < $250,000 (ghost liquidity); turnover 0.001 < 0.02 (nobody actually trades it)
+✕ STRX: 24h volume $1,836 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); hourly volatility 2.06% — too wild to size a position against
+✕ SNDKX: 24h volume $224,912 < $250,000 (ghost liquidity); turnover 0.011 < 0.02 (nobody actually trades it); tokenized stock/ETF/commodity — out of scope
+✕ QTC: hourly volatility 3.00% — too wild to size a position against
+✕ VATRENI: 24h volume $3,818 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ META: hourly volatility 1.75% — too wild to size a position against
+✕ ZCAT: hourly volatility 3.61% — too wild to size a position against
+✕ SI: hourly volatility 4.49% — too wild to size a position against
+✕ FLUID: turnover 0.008 < 0.02 (nobody actually trades it); -25% in 7d — falling knife; hourly volatility 1.58% — too wild to size a position against
+✕ SECZ: 24h volume $0 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it)
+✕ UP: -48% in 7d — falling knife; hourly volatility 2.02% — too wild to size a position against
+✕ $INF8: 24h volume $8,019 < $250,000 (ghost liquidity); turnover 0.000 < 0.02 (nobody actually trades it); -61% in 7d — falling knife; hourly volatility 9.78% — too wild to size a position against
+
+== TRENDING SOLANA POOLS (CoinGecko onchain) ==
+· TWO / SOL — reserve $91.5K, 24h vol $3.1M
+· QEPE / WBTC — reserve $55.3K, 24h vol $2.1M
+· bob / SOL — reserve $28.2K, 24h vol $2.4M
+· FUNNY / SOL — reserve $42.0K, 24h vol $81.5K
+· ETCHY / SOL — reserve $231.9K, 24h vol $985.4K
+
+== NEW POOLS — handle with care ==
+· STENKS / SOL — reserve $0.00 (created 2026-12-11T06:45:14Z)
+· TOAD / SOL — reserve $1.1K (created 2026-12-11T06:45:11Z)
+· DOOB / SOL — reserve $1.3K (created 2026-12-11T06:45:08Z)
+· PK / SOL — reserve $1.3K (created 2026-12-11T06:45:05Z)
+· CRY / GMEx — reserve $2.7K (created 2026-12-11T06:45:04Z)
+
+== PAPER LEDGER ==
+Paper bankroll: $5,000.00 (open positions 1, unrealised $+0.00, closed 0)
+  OPEN  RIF      entry $0.0359479  now $0.0359479  +0.00%
+
+Sources (CoinGecko API calls this run):
+  https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-ecosystem&order=market_cap_desc&per_page=250&page=1&sparkline=true&price_change_percentage=1h%2C24h%2C7d
+  https://api.coingecko.com/api/v3/onchain/networks/solana/trending_pools
+  https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools
+
+Paper events this run:
+  OPEN RIF paper $250 @ $0.0359479 (score 62.7)

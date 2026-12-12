@@ -1,0 +1,21 @@
+# Live Analyst-key memo, 13 Dec 2026 00:24 WIB, pro-api.coingecko.com
+
+# Due-diligence memo — Bonk (BONK)
+Mode: live CoinGecko API
+Categories: BNB Chain Ecosystem, Solana Ecosystem, Polygon Ecosystem, Meme, Arbitrum Ecosystem, Ethereum Ecosystem, Aptos Ecosystem, Dog-Themed, Solana Meme, Neon Ecosystem, GMCI Meme Index, GMCI Index, Made in USA, Unichain Ecosystem, Coinbase 50 Index, 4chan-Themed
+Price: $1.89e-06 · Market cap: $166,587,758 · 24h volume: $11,474,767
+Supply: 87,994,253,665,283 circulating of 87,994,253,665,286 (100.0% float — dilution overhang 0.0%)
+Sentinel verdict: SIGNAL (score 79.3/100)
+  - liquidity 30.0/30 — 24h volume $11,474,767, turnover 0.069
+  - momentum 23.8/30 — 1h +0.2%, 24h +1.6%, 7d +15.0%
+  - stability 10.5/20 — hourly volatility 0.84% (7d sparkline)
+  - drawdown 14.9/20 — max 7d drawdown 9.2%
+
+Solana mint (CoinGecko platforms.solana): DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+On-chain check via https://api.mainnet-beta.solana.com: exists=True, decimals=5, supply=87994253665282.86
+  ✓ mint & freeze authorities revoked
+
+Sources:
+  https://pro-api.coingecko.com/api/v3/coins/bonk?localization=false&tickers=false&market_data=true&community_data=false&developer_data=false&sparkline=true
+  https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-ecosystem&order=market_cap_desc&per_page=250&page=1&sparkline=true&price_change_percentage=1h%2C24h%2C7d
+Data by CoinGecko API. Not financial advice.
